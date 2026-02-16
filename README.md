@@ -1,0 +1,2 @@
+A basic data science project on youtube video analysis that we have used the python and we have used pandas to read the data set and to find the null values by .isnull() and duplicates using .duplicatd()
+and we have  calculated the engaement of the audinece in youtube and we have ploted the bar graph on most viewed video and pie chart on which counrty have highest video and the histrogram for the view freqency and we hav used the matplotlib python library here 
